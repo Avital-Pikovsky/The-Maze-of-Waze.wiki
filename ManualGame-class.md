@@ -1,3 +1,7 @@
+## This class represents the manual game mode.
+It allows the player to choose the start locations of the of the robots, and to move them around on the graph, eating them and follow his score throughout the game.
+
+
 ### Parameters:
 
 private static int robPoint = 0.
