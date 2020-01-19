@@ -1,3 +1,10 @@
+## This class represent the auto game mode
+
+It contains algorithms that suppose to maximize the score on each stage of the game.
+
+It places the robots on the best starters positions, near the fruits,
+and move them on the graph towards the next fruits.
+
 ### Parameters:
 
 private MyGameGUI my.
