@@ -1,10 +1,10 @@
 ### Parameters:
 
-private static int robPoint = 0;
+private static int robPoint = 0.
 
 private DGraph d.
 
-double EPSILON = 0.0005;
+double EPSILON = 0.0005.
 
 private game_service game.
 
