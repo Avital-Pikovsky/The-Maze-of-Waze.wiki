@@ -14,7 +14,7 @@ private double value.
 
 private Point3D pos.
 
-### Constructors:
+### Constructor:
 
 Robot(int speed, int src, int dest, int id, Point3D pos) - A full constructor, setting all the params.
 	
