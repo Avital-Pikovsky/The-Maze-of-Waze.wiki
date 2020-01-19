@@ -1,6 +1,7 @@
 ### Parameters:
 
 private DGraph d.
+
 private game_service game.
 
 ### Constructor:
