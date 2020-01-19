@@ -67,3 +67,6 @@ getGame&setGame(game_service game)
 
 getAlgo&setAlgo(Graph_Algo ga)
 
+![2](https://user-images.githubusercontent.com/57085913/72685777-0f394a00-3af6-11ea-9325-9a5c6548970c.jpeg)
+![1](https://user-images.githubusercontent.com/57085913/72685787-1d876600-3af6-11ea-85fb-4f88e0eb4b90.jpeg)
+![4](https://user-images.githubusercontent.com/57085913/72685791-29732800-3af6-11ea-9254-2ec994b7d8b3.jpeg)
