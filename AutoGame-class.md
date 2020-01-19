@@ -1,4 +1,4 @@
-## This class represent the auto game mode
+## This class represent the auto game mode.
 
 It contains algorithms that suppose to maximize the score on each stage of the game.
 
