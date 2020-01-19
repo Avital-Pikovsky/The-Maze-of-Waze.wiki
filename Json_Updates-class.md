@@ -1,0 +1,14 @@
+### Parameters:
+
+private DGraph d.
+private game_service game.
+
+
+Json_Updates(MyGameGUI my) - A constructor thats get MyGameGUI object and set the parameters by it.
+
+init(game_service game) - This method initializes a Graph from a game json file, extracting the edges, nodes and the number of robots.
+
+updateRobots - This method extracts the current robots situation from the game json and adding it to the graph.
+
+updateFruits - This method extracts the current fruits situation from the game json and adding it to the graph.
+
