@@ -3,8 +3,12 @@
 private DGraph d.
 private game_service game.
 
+### Constructor:
+
 
 Json_Updates(MyGameGUI my) - A constructor thats get MyGameGUI object and set the parameters by it.
+### Functions:
+
 
 init(game_service game) - This method initializes a Graph from a game json file, extracting the edges, nodes and the number of robots.
 
