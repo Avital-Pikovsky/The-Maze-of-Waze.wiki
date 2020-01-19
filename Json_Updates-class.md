@@ -1,3 +1,5 @@
+## This class uses Json files to extract details from the game server to our graph and finally to the gui.
+
 ### Parameters:
 
 private DGraph d.
