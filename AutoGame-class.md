@@ -1,3 +1,12 @@
+### Parameters:
+
+private MyGameGUI my.
+
+double EPSILON = 0.00000001;
+
+private game_service game.
+
+private DGraph d.
 
 
 
