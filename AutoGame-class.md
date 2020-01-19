@@ -1,0 +1,28 @@
+
+
+
+
+### Constructors:
+
+AutoGame() - Default constructor, create new AutoGame with empty parameters.
+
+AutoGame(MyGameGUI my) - Constructor that gets MyGameGUI and set the parameters by it.
+
+### Functions:
+
+allFruitToEdges(List<Fruit> list) -  This method set a source and destination for a list of fruits.
+
+FruitToEdge(Fruit f) - This method gets a fruit as an arguments, looping on the graph edges, and with math formula decides on which edge that fruit exist.
+
+addAutoRobot - Method that locates each robot near a fruit before the start of the game.
+
+AutoNextNode(List<Robot> list) - Method that decides each robot next move throughout the game.
+The purpose of this method is to eat as many fruits in the most efficient way, calculating the shortest paths and considering the other robots in the way.
+
+### Setters&Getters:
+
+getGUI&setGui(MyGameGUI g)
+
+getGame&setGame(game_service game)
+
+getD&setD(DGraph d)
