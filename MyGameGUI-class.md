@@ -1,3 +1,24 @@
+### Parameters:
+
+private DGraph d.
+
+double EPSILON = 0.0005.
+
+private game_service game.
+
+private Graph_Algo gra.
+
+private graph g.
+
+private static double minX=0, maxX=0, minY=0, maxY=0.
+
+private static int scoreInt.
+
+private String[] RobotsImg.
+
+private String[] FruitImg.
+
+private String[] GameImg.
 
 
 
