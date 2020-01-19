@@ -2,7 +2,7 @@
 
 private MyGameGUI my.
 
-double EPSILON = 0.00000001;
+double EPSILON = 0.00000001.
 
 private game_service game.
 
