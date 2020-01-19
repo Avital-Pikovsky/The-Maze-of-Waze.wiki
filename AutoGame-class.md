@@ -35,7 +35,7 @@ addAutoRobot - Method that locates each robot near a fruit before the start of t
 AutoNextNode(List<Robot> list) - Method that decides each robot next move throughout the game.
 The purpose of this method is to eat as many fruits in the most efficient way, calculating the shortest paths and considering the other robots in the way.
 
-### Setters&Getters:
+### Getters&Setters:
 
 getGUI&setGui(MyGameGUI g)
 
