@@ -33,7 +33,7 @@ MyGameGUI(graph g) - A constructor that gets a graph as an argument and setting 
 
 init(graph gr) - Initialize the Graph_GUI from given graph.
 
-initFromJson(Json_Updates ju) -  Initialize this GUI from a [https://github.com/Avital-Pikovsky/The-Maze-of-Waze/wiki/_new](Json_updates) object, mirroring this graph from the game server.
+initFromJson(Json_Updates ju) -  Initialize this GUI from a [Json_update](https://github.com/Avital-Pikovsky/The-Maze-of-Waze/wiki/_new) object, mirroring this graph from the game server.
 
 drawFirstGraph(Json_Updates ju) - The main paint function, drawing the whole graph, with edges, nodes and fruits.
 
