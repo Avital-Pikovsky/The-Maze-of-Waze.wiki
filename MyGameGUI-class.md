@@ -5,7 +5,27 @@ After updating the graph from json file throu the JSON_UPDATES class,
 
 it draws all the aspects of the game: Robots, fruits, canvas, edges and nodes.
 
-It also shows the current time, score and details of the game.
+
+*It also shows the current time, score and details of the game.
+
+throughout the game you can use the buttons to get certain information.
+
+1.How much games we played in the server :
+
+extract from the database the amount of games that you played on this server.
+
+2.Our max game:
+
+display the max game that you can play at the moment.
+
+3.Our higher score for each level:
+
+display your record for each level in a table.
+
+4.Our rank for each level:
+
+display the position of your record relatively to others.
+
 ### Parameters:
 
 private DGraph d.
