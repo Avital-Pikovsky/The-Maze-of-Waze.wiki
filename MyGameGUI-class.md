@@ -77,13 +77,19 @@ reDrawFruits - Method that is used to update the fruits situation on the graph d
 
 reDrawRobots - Method that is used to update the robots situation on the graph during the game.
 
-printScore - Prints the current left time and score during the game.
-
+void printOnCanvas() -Prints the current left time and score during the game.
+	 
 gui - The main GAME method, asks the player which game mode a game level he wants to play, setting the graph by his choice, and calls the Manual\Auto game methods.
 
 playManual(Json_Updates ju) - This method gives the player the ability to play manually, place the robots and moving them as he wish.
 
 playAuto(Json_Updates ju) - This method allows the player to see the game played automatically.
+
+
+synchronized void ThreadMove() - This Thread will move the robots on the graph with a dynamic sleep time,
+ that will be decided by the distance between the robot and his closest fruit.
+ 
+
 
 ### Getters&Setters:
 
