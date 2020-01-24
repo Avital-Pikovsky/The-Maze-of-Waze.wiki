@@ -6,9 +6,9 @@ After updating the graph from json file throu the JSON_UPDATES class,
 it draws all the aspects of the game: Robots, fruits, canvas, edges and nodes.
 
 
-* It also shows the current time, score and details of the game.
+It also shows the current time, score and details of the game.
 
-throughout the game you can use the buttons to get certain information.
+* Throughout the game you can use the buttons to get certain information:
 
 1.How much games we played in the server :
 
